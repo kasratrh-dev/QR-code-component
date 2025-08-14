@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap");
+
+:root {
+    --White: hsl(0, 0%, 100%);
+    --Slate_300: hsl(212, 45%, 89%);
+    --Slate_500: hsl(216, 15%, 48%);
+    --Slate_900: hsl(218, 44%, 22%);
+    --ff-base: "Outfit", sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--ff-base);
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: var(--Slate_300);
+}
+
+.container {
+    background-color: var(--White);
+    width: 320px;
+    border-radius: 20px;
+    padding: 16px 24px;
+}
+img {
+    display: block;
+    height: auto;
+    width: 100%;
+    border-radius: 12px;
+}
+.qr-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.container .card-title {
+    text-align: center;
+    font-weight: 700;
+    color: var(--Slate_900);
+    line-height: 1.3;
+    margin-bottom: 16px;
+    font-size: 22px;
+}
+
+.container .card-description {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--Slate_500);
+    line-height: 1.6;
+}
+
+@media (max-width: 360px) {
+    .container {
+        padding: 16px;
+    }
+    .qr-container {
+        width: 100%;
+    }
+}
